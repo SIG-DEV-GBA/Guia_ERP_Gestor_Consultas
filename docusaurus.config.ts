@@ -84,11 +84,11 @@ const config: Config = {
             },
             {
               label: 'Primeros Pasos',
-              to: '/category/primeros-pasos',
+              to: '/primeros-pasos/login',
             },
             {
               label: 'Gestión de Consultas',
-              to: '/category/gestion-consultas',
+              to: '/gestion-consultas/ver-lista',
             },
           ],
         },
@@ -97,11 +97,11 @@ const config: Config = {
           items: [
             {
               label: 'Dashboard',
-              to: '/category/dashboard',
+              to: '/dashboard/metricas',
             },
             {
               label: 'Plantillas',
-              to: '/category/plantillas',
+              to: '/plantillas/crear',
             },
             {
               label: 'FAQ',

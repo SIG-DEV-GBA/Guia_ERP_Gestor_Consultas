@@ -318,7 +318,7 @@ Ahora que conoces el Dashboard General y sus métricas, puedes:
 
 1. **[Ver y filtrar consultas](../gestion-consultas/ver-lista)** - Aprende a usar la vista completa con filtros avanzados
 2. **[Responder una consulta](../gestion-consultas/responder)** - Guía paso a paso para enviar respuestas
-3. **[Crear plantillas](../plantillas/crear-plantilla)** - Optimiza tu tiempo con respuestas predefinidas
+3. **[Crear plantillas](../plantillas/crear)** - Optimiza tu tiempo con respuestas predefinidas
 
 :::info ¿Dudas sobre el Dashboard?
 Si tienes preguntas sobre cómo interpretar alguna métrica o necesitas ayuda, contacta con tu supervisor o consulta el soporte técnico.

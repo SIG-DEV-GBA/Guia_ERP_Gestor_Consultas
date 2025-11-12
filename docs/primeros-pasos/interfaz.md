@@ -281,7 +281,7 @@ Ahora que conoces cómo navegar por el Portal de Herramientas y acceder a la apl
 
 1. **[Ver la lista de consultas](../gestion-consultas/ver-lista)** - Explora las consultas disponibles en detalle
 2. **[Responder una consulta](../gestion-consultas/responder)** - Aprende a enviar respuestas a los ciudadanos
-3. **[Usar plantillas](../plantillas/crear-plantilla)** - Crea respuestas predefinidas para mayor eficiencia
+3. **[Usar plantillas](../plantillas/crear)** - Crea respuestas predefinidas para mayor eficiencia
 
 :::info ¿Necesitas Ayuda?
 Si tienes dudas sobre cualquier elemento de la interfaz o no puedes acceder a alguna sección, contacta con soporte técnico o consulta esta documentación.

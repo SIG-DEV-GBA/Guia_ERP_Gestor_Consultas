@@ -931,7 +931,7 @@ Ahora que sabes cómo responder consultas profesionalmente, aprende sobre:
 
 1. **[Asignar consultas](./asignar)** - Cómo distribuir el trabajo en equipo
 2. **[Cerrar consultas](./cerrar)** - Finalizar casos correctamente
-3. **[Crear plantillas](../plantillas/crear-plantilla)** - Optimiza tu tiempo con respuestas predefinidas
+3. **[Crear plantillas](../plantillas/crear)** - Optimiza tu tiempo con respuestas predefinidas
 
 :::info ¿Dudas al Responder?
 Si tienes dudas sobre cómo responder una consulta específica:

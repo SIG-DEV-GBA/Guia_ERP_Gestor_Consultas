@@ -373,9 +373,9 @@ Si marcaste **todas las casillas**, puedes cerrar con confianza.
 
 Ahora que dominas el cierre de consultas, explora:
 
-1. **[Métricas y Reportes](../reportes/metricas)** - Analiza tu desempeño
-2. **[Archivar Consultas](./archivar)** - Limpia consultas antiguas
-3. **[Plantillas](../plantillas/crear-plantilla)** - Optimiza respuestas frecuentes
+1. **[Métricas y Reportes](../dashboard/metricas)** - Analiza tu desempeño
+2. **[Archivar Consultas]()** - Limpia consultas antiguas
+3. **[Plantillas](../plantillas/crear)** - Optimiza respuestas frecuentes
 
 :::info ¿Dudas sobre Cerrar?
 Si tienes dudas sobre si cerrar o no una consulta:

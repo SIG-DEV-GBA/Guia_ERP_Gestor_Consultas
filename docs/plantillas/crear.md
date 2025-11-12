@@ -683,7 +683,7 @@ Ahora que sabes crear y gestionar plantillas profesionales:
 
 1. **[Usar Plantillas al Responder](./usar)** - Cómo insertar y personalizar plantillas
 2. **[Responder Consultas](../gestion-consultas/responder)** - Workflow completo de respuesta
-3. **[Buenas Prácticas](../best-practices)** - Tips para mejorar tus respuestas
+3. **[Buenas Prácticas]()** - Tips para mejorar tus respuestas
 
 :::info ¿Necesitas Ayuda con Plantillas?
 Si tienes dudas sobre:
